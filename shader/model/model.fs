@@ -198,7 +198,7 @@ void main() {
     }
 
     // 环境光
-    vec3 ambient = vec3(0.03) * albedo * pbrAO;
+    vec3 ambient = vec3(0.09) * albedo * pbrAO;
 
     vec3 color = ambient + Lo;
 
