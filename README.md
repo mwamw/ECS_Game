@@ -3,7 +3,7 @@
 这是一个基于 `SDL2 + OpenGL + ImGui + Assimp + C++20` 的 3D 场景运行时示例，包含基础 ECS、模型渲染、场景保存加载和运行时调试面板。
 
 ## 功能概览
-
+- ![alt text](image.png)
 - 单一主程序入口：`Game.exe`
 - 轻量 ECS 组织
 - 3D 模型加载与渲染
