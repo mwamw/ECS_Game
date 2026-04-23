@@ -1,0 +1,41 @@
+# 3ds Max Wavefront OBJ Exporter - Modified with texture paths
+
+newmtl M_DKM_Boots
+	Kd 0.5880 0.5880 0.5880
+	Ks 0.9000 0.9000 0.9000
+	d 1.0000
+	Ni 1.5200
+	illum 2
+	map_Kd ../Textures/Unity/T_DKM_Boots_AlbedoTransparency.tga
+
+newmtl M_DKM_Helmet
+	Kd 0.5880 0.5880 0.5880
+	Ks 0.9000 0.9000 0.9000
+	d 1.0000
+	Ni 1.5200
+	illum 2
+	map_Kd ../Textures/Unity/T_DKM_Helmet_AlbedoTransparency.tga
+
+newmtl M_DKM_Armor
+	Kd 0.5882 0.5882 0.5882
+	Ks 0.9000 0.9000 0.9000
+	d 1.0000
+	Ni 1.5200
+	illum 2
+	map_Kd ../Textures/Unity/T_DKM_Armor_AlbedoTransparency.tga
+
+newmtl M_DKM_Gauntlets
+	Kd 0.5882 0.5882 0.5882
+	Ks 0.9000 0.9000 0.9000
+	d 1.0000
+	Ni 1.5200
+	illum 2
+	map_Kd ../Textures/Unity/T_DKM_Gauntlets_AlbedoTransparency.tga
+
+newmtl M_DKM_Pants
+	Kd 0.5882 0.5882 0.5882
+	Ks 0.9000 0.9000 0.9000
+	d 1.0000
+	Ni 1.5200
+	illum 2
+	map_Kd ../Textures/Unity/T_DKM_Pants_AlbedoTransparency.tga
